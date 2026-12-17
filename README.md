@@ -1,8 +1,8 @@
-IndusAssist AI
+## IndusAssist AI
 
-AI-Powered Industrial Equipment Troubleshooting & Maintenance Assistant
+## AI-Powered Industrial Equipment Troubleshooting & Maintenance Assistant
 
-📌 Project Overview
+## 📌 Project Overview
 
 IndusAssist AI is an AI-powered industrial equipment troubleshooting and maintenance assistant developed using Generative AI and Retrieval-Augmented Generation (RAG).
 
@@ -12,13 +12,13 @@ It retrieves relevant information from the uploaded technical manuals using sema
 
 The main objective is to make searching and understanding complex industrial equipment documentation easier and faster.
 
-🖥️ Application Preview
+## 🖥️ Application Preview
 
-"IndusAssist AI Frontend" (docs/indusassist-interface.png)
+!"IndusAssist AI Frontend" (docs/indusassist-interface.png)
 
 IndusAssist AI application interface showing uploaded industrial manuals, troubleshooting questions and AI-generated responses.
 
-✨ Key Features
+## ✨ Key Features
 
 - Upload industrial equipment manuals in PDF format.
 - Extract text from uploaded PDF documents.
@@ -33,7 +33,7 @@ IndusAssist AI application interface showing uploaded industrial manuals, troubl
 - Separate troubleshooting information by manual.
 - Provide a web-based interface for interacting with the AI assistant.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 Technology| Purpose
 Python 3.11| Main programming language
@@ -48,7 +48,7 @@ Google Gemini API| LLM-based answer generation
 LangChain Text Splitters| Text chunking
 PDF processing library| PDF text extraction
 
-🧠 RAG Architecture and Workflow
+## 🧠 RAG Architecture and Workflow
 
 IndusAssist AI uses a Retrieval-Augmented Generation (RAG) pipeline.
 
@@ -72,8 +72,8 @@ Question Answering Pipeline
 8. LLM Response Generation: Google Gemini generates an answer using the retrieved context.
 9. Source References: The application displays the source manual names and page numbers.
 
-🔄 Project Architecture
-
+## 🔄 Project Architecture
+```text
                 USER
                   |
                   v
@@ -116,8 +116,9 @@ Question Answering Pipeline
                            v
                     Frontend Display
 
-📂 Project Structure
-
+```
+## 📂 Project Structure
+```text
 IndusAssist-AI/
 │
 ├── backend/
@@ -145,10 +146,10 @@ IndusAssist-AI/
 │
 ├── README.md
 └── .gitignore
-
+```
 Note: This is the documented logical structure. Adjust individual filenames or folders if your final local project structure differs.
 
-⚙️ Installation and Setup
+## ⚙️ Installation and Setup
 
 Prerequisites
 
@@ -199,7 +200,7 @@ Open the following URL in your browser:
 
 http://127.0.0.1:8000/app/
 
-💡 Example Questions
+## 💡 Example Questions
 
 Users can ask questions such as:
 
@@ -209,7 +210,7 @@ Users can ask questions such as:
 - Explain a particular fault code using the uploaded Siemens manual.
 - What information is available about a particular industrial equipment component?
 
-🧪 Testing and Validation
+## 🧪 Testing and Validation
 
 The application was tested with different types of questions:
 
@@ -221,7 +222,7 @@ The application was tested with different types of questions:
 
 The tests helped validate semantic retrieval, manual separation, source references, duplicate removal and context-based answer generation.
 
-🔐 Responsible AI and Limitations
+## 🔐 Responsible AI and Limitations
 
 - Answers depend on the quality and content of uploaded manuals.
 - The system uses retrieved manual context to generate responses.
@@ -230,7 +231,7 @@ The tests helped validate semantic retrieval, manual separation, source referenc
 - AI-generated responses should be verified against the original manufacturer documentation.
 - This application supports industrial troubleshooting but does not replace qualified engineering judgement or official safety procedures.
 
-🚀 Future Enhancements
+## 🚀 Future Enhancements
 
 - Fault-code-specific retrieval and troubleshooting.
 - More precise page-level citations for individual recommendations.
@@ -238,16 +239,6 @@ The tests helped validate semantic retrieval, manual separation, source referenc
 - Additional industrial equipment manual support.
 - Enhanced error handling and validation.
 
-👩‍💻 Author
+## 👩‍💻 Author
 
 Divya Sagar Patil
-
-AI / Machine Learning | Generative AI | Python
-
-🎯 Project Objective
-
-To develop an AI-powered industrial assistant that uses Generative AI and Retrieval-Augmented Generation to make technical manual searching and industrial troubleshooting more accessible and efficient.
-
----
-
-IndusAssist AI – AI-Powered Industrial Equipment Troubleshooting & Maintenance Assistant
