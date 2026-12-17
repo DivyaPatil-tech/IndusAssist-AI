@@ -1,6 +1,4 @@
-## IndusAssist AI
-
-## AI-Powered Industrial Equipment Troubleshooting & Maintenance Assistant
+## AI-Powered Industrial Equipment Troubleshooting & Maintenance Assistant (IndusAssist-AI)
 
 ## 📌 Project Overview
 
@@ -14,7 +12,7 @@ The main objective is to make searching and understanding complex industrial equ
 
 ## 🖥️ Application Preview
 
-!"IndusAssist AI Frontend" (docs/indusassist-interface.png)
+![IndusAssist AI Frontend](docs/indusassist-interface.png)
 
 IndusAssist AI application interface showing uploaded industrial manuals, troubleshooting questions and AI-generated responses.
 
@@ -34,7 +32,7 @@ IndusAssist AI application interface showing uploaded industrial manuals, troubl
 - Provide a web-based interface for interacting with the AI assistant.
 
 ## 🛠️ Technologies Used
-
+``` text
 Technology| Purpose
 Python 3.11| Main programming language
 FastAPI| Backend API development
@@ -47,12 +45,13 @@ all-MiniLM-L6-v2| Embedding model
 Google Gemini API| LLM-based answer generation
 LangChain Text Splitters| Text chunking
 PDF processing library| PDF text extraction
+```
 
 ## 🧠 RAG Architecture and Workflow
 
 IndusAssist AI uses a Retrieval-Augmented Generation (RAG) pipeline.
 
-Document Processing Pipeline
+**Document Processing Pipeline**
 
 1. PDF Upload: User uploads an industrial equipment manual.
 2. Text Extraction: Text is extracted from the PDF document.
@@ -60,7 +59,7 @@ Document Processing Pipeline
 4. Embedding Generation: Sentence Transformers converts text chunks into numerical vectors.
 5. Vector Storage: Embeddings and document metadata are stored in ChromaDB.
 
-Question Answering Pipeline
+**Question Answering Pipeline**
 
 1. User Query: User enters an industrial troubleshooting question.
 2. Query Embedding: The question is converted into an embedding.
@@ -73,7 +72,7 @@ Question Answering Pipeline
 9. Source References: The application displays the source manual names and page numbers.
 
 ## 🔄 Project Architecture
-```text
+``` text
                 USER
                   |
                   v
@@ -118,7 +117,7 @@ Question Answering Pipeline
 
 ```
 ## 📂 Project Structure
-```text
+``` text
 IndusAssist-AI/
 │
 ├── backend/
@@ -151,14 +150,14 @@ Note: This is the documented logical structure. Adjust individual filenames or f
 
 ## ⚙️ Installation and Setup
 
-Prerequisites
+**Prerequisites**
 
 - Python 3.11
 - Visual Studio Code
 - Git
 - Google Gemini API key
 
-Step 1: Clone the Repository
+**Step 1: Clone the Repository**
 
 git clone https://github.com/YOUR_GITHUB_USERNAME/IndusAssist-AI.git
 
@@ -168,7 +167,7 @@ cd IndusAssist-AI
 
 Replace "YOUR_GITHUB_USERNAME" with your actual GitHub username.
 
-Step 2: Create a Virtual Environment
+**Step 2: Create a Virtual Environment**
 
 python -m venv venv
 
@@ -176,25 +175,25 @@ Activate the environment on Windows:
 
 venv\Scripts\activate
 
-Step 3: Install Dependencies
+**Step 3: Install Dependencies**
 
 If the project contains a "requirements.txt" file:
 
 pip install -r requirements.txt
 
-Step 4: Configure Gemini API
+**Step 4: Configure Gemini API**
 
 Configure your Google Gemini API key using the environment variable expected by your backend code.
 
 Keep API keys private. Never upload API keys or secret configuration files to GitHub.
 
-Step 5: Run the Application
+**Step 5: Run the Application**
 
 From the main project directory, execute:
 
 uvicorn backend.main:app --reload
 
-Step 6: Open the Application
+**Step 6: Open the Application**
 
 Open the following URL in your browser:
 
