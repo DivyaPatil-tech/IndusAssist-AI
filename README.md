@@ -32,7 +32,7 @@ IndusAssist AI application interface showing uploaded industrial manuals, troubl
 - Provide a web-based interface for interacting with the AI assistant.
 
 ## 🛠️ Technologies Used
-``` text
+|---|---:|
 Technology| Purpose
 Python 3.11| Main programming language
 FastAPI| Backend API development
@@ -45,7 +45,6 @@ all-MiniLM-L6-v2| Embedding model
 Google Gemini API| LLM-based answer generation
 LangChain Text Splitters| Text chunking
 PDF processing library| PDF text extraction
-```
 
 ## 🧠 RAG Architecture and Workflow
 
