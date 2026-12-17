@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IndusAssist AI | Industrial Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">⚙ IndusAssist AI</div>
+        <p>Industrial Equipment Troubleshooting Assistant</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome-section">
+            <h1>Your Industrial Maintenance Assistant</h1>
+            <p>
+                Ask questions about industrial equipment,
+                maintenance and troubleshooting.
+            </p>
+        </section>
+
+        <section class="chat-container">
+
+            <div class="upload-area">
+    <label for="pdf-upload">
+        📄 Upload Industrial Manual (PDF)
+    </label>
+
+    <input
+        type="file"
+        id="pdf-upload"
+        accept=".pdf,application/pdf"
+    >
+
+    <button id="upload-button">
+        Upload PDF
+    </button>
+
+    <p id="upload-status"></p>
+
+    <div class="manuals-list">
+
+    <button type="button" id="manuals-toggle" class="manuals-toggle">
+        <span>📚 Uploaded Manuals</span>
+        <span id="manual-count">3 Manuals</span>
+        <span id="manual-arrow">▼</span>
+    </button>
+
+    <div id="manuals-content" hidden>
+        <ul id="manual-list">
+            <li>Loading manuals...</li>
+        </ul>
+    </div>
+
+</div>
+
+
+</div>
+
+            <div id="chat-messages" class="chat-messages">
+                <div class="welcome-message">
+                    <h3>Hello! Welcome to IndusAssist AI.</h3>
+                    <p>
+                        Ask me anything about your uploaded
+                        industrial equipment manuals.
+                    </p>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <textarea
+                    id="question-input"
+                    placeholder="Ask your industrial maintenance question..."
+                    rows="2"
+                ></textarea>
+
+                <button id="ask-button">
+                    Ask IndusAssist
+                </button>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>
+                IndusAssist AI | AI-Powered Industrial
+                Troubleshooting System
+            </p>
+        </footer>
+
+    </main>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
