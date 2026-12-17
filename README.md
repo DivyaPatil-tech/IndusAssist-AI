@@ -32,8 +32,9 @@ IndusAssist AI application interface showing uploaded industrial manuals, troubl
 - Provide a web-based interface for interacting with the AI assistant.
 
 ## 🛠️ Technologies Used
-|---|---:|
+
 Technology| Purpose
+|---|---|
 Python 3.11| Main programming language
 FastAPI| Backend API development
 HTML| Frontend structure
